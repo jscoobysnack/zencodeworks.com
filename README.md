@@ -120,11 +120,12 @@ Value: <your-pages-site>.pages.dev
 - Accessible HTML
 - Minimal, zen-inspired aesthetic
 - SEO meta tags and Open Graph tags
-- Custom favicon
+- Dark theme with teal/violet accents
+- Logo-based favicon and Apple touch icon
 
 ## 📧 Contact
 
-Email: kubiak@zencodeworks.com
+App users can reach us through the Help or Feedback option inside each app, or through the support link on the app's App Store / Google Play listing.
 
 ---
 
